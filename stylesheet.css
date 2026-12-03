@@ -1,6 +1,9 @@
 .title {
     color: #02ccba;
   }
-.detail {
-  color: #555555;
+
+.detail,
+.detail p,
+.detail h3 {
+  color: #666666;
 }
